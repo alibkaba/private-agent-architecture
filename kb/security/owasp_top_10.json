@@ -1,0 +1,82 @@
+[
+  {
+    "id": "A01",
+    "category": "Broken Access Control",
+    "severity": "CRITICAL",
+    "remediation_pattern": "enforce_least_privilege",
+    "internal_policy": "SEC-2024-001",
+    "auto_flag": true
+  },
+  {
+    "id": "A02",
+    "category": "Cryptographic Failures",
+    "severity": "CRITICAL",
+    "remediation_pattern": "enforce_tls_aes256",
+    "internal_policy": "SEC-2024-002",
+    "auto_flag": true
+  },
+  {
+    "id": "A03",
+    "category": "Injection",
+    "severity": "CRITICAL",
+    "remediation_pattern": "parameterized_queries",
+    "internal_policy": "SEC-2024-011",
+    "auto_flag": true
+  },
+  {
+    "id": "A04",
+    "category": "Insecure Design",
+    "severity": "HIGH",
+    "remediation_pattern": "threat_model_review",
+    "internal_policy": "SEC-2024-004",
+    "auto_flag": false
+  },
+  {
+    "id": "A05",
+    "category": "Security Misconfiguration",
+    "severity": "HIGH",
+    "remediation_pattern": "hardening_checklist",
+    "internal_policy": "SEC-2024-005",
+    "auto_flag": true
+  },
+  {
+    "id": "A06",
+    "category": "Vulnerable and Outdated Components",
+    "severity": "HIGH",
+    "remediation_pattern": "dependency_audit",
+    "internal_policy": "SEC-2024-006",
+    "auto_flag": true
+  },
+  {
+    "id": "A07",
+    "category": "Identification and Authentication Failures",
+    "severity": "CRITICAL",
+    "remediation_pattern": "mfa_enforcement",
+    "internal_policy": "SEC-2024-007",
+    "auto_flag": true
+  },
+  {
+    "id": "A08",
+    "category": "Software and Data Integrity Failures",
+    "severity": "HIGH",
+    "remediation_pattern": "ci_cd_signing",
+    "internal_policy": "SEC-2024-008",
+    "auto_flag": false
+  },
+  {
+    "id": "A09",
+    "category": "Security Logging and Monitoring Failures",
+    "severity": "MEDIUM",
+    "remediation_pattern": "centralized_logging",
+    "internal_policy": "SEC-2024-009",
+    "auto_flag": false
+  },
+  {
+    "id": "A10",
+    "category": "Server-Side Request Forgery",
+    "severity": "HIGH",
+    "remediation_pattern": "allowlist_validation",
+    "internal_policy": "SEC-2024-010",
+    "auto_flag": true
+  }
+]
