@@ -1,0 +1,30 @@
+[
+  {
+    "ticker": "VTI",
+    "asset_class": "US Large Cap",
+    "current_value": 45000.00,
+    "target_alloc_pct": 50.0,
+    "expense_ratio": 0.03
+  },
+  {
+    "ticker": "VXUS",
+    "asset_class": "International Cap",
+    "current_value": 25000.00,
+    "target_alloc_pct": 30.0,
+    "expense_ratio": 0.07
+  },
+  {
+    "ticker": "BND",
+    "asset_class": "US Bonds",
+    "current_value": 20000.00,
+    "target_alloc_pct": 10.0,
+    "expense_ratio": 0.03
+  },
+  {
+    "ticker": "CASH",
+    "asset_class": "Cash/Short-Term",
+    "current_value": 10000.00,
+    "target_alloc_pct": 10.0,
+    "expense_ratio": 0.00
+  }
+]

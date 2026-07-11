@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  agent:
+    build: .
+    container_name: private-agent-sandbox
+    volumes:
+      - .:/workspace
+    environment:
+      - ENVIRONMENT=sandbox
+    stdin_open: true
+    tty: true

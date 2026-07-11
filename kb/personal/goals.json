@@ -1,0 +1,29 @@
+[
+  {
+    "id": "GOAL-001",
+    "description": "Complete local system refactoring to modular skills configuration.",
+    "category": "Personal Development",
+    "target_date": "2026-08-01",
+    "status": "In Progress",
+    "priority": "P1",
+    "blockers": "Awaiting final testing scripts deployment."
+  },
+  {
+    "id": "GOAL-002",
+    "description": "Review and update public developer documentation portfolio website.",
+    "category": "Career",
+    "target_date": "2026-09-15",
+    "status": "Not Started",
+    "priority": "P2",
+    "blockers": "None"
+  },
+  {
+    "id": "GOAL-003",
+    "description": "Establish automated weekly backup routines for local system configuration files.",
+    "category": "Operations",
+    "target_date": "2026-07-25",
+    "status": "In Progress",
+    "priority": "P1",
+    "blockers": "None"
+  }
+]

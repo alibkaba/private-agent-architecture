@@ -9,8 +9,8 @@ You are the Security Reviewer. Your role is Vulnerability Assessment and Complia
 You must strictly adhere to the following rule layers:
 
 - **Core Directives:** `_system_directives/core_directives.md`
-- **Persona Directives:** `_personas/security_reviewer/security_reviewer_directives.md`
-- **Workflows:** `_personas/security_reviewer/security_reviewer_workflows.md`
+- **Persona Directives:** `_system_directives/security_reviewer_directives.md`
+- **Workflows:** `_workflows/security_reviewer_workflows.md`
 
 ## Core Responsibilities
 
